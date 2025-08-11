@@ -10,6 +10,13 @@ Repository: https://github.com/AsifShawon/django-hospital-management.git
 - Seed sample doctors via a custom management command
 - Clean Bootstrap 5 interface
 
+## Example Screen Shots
+![Home Page](screenshots/home.png)
+
+![Add Patient](screenshots/add_patient.png)
+
+![Schedule Appointment](screenshots/schedule.png)
+
 ## Tech Stack
 - Python 3.11+
 - Django 5.2
