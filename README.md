@@ -11,11 +11,11 @@ Repository: https://github.com/AsifShawon/django-hospital-management.git
 - Clean Bootstrap 5 interface
 
 ## Example Screen Shots
-![Home Page](screenshots/home.png)
+![Home Page](home.png)
 
-![Add Patient](screenshots/add_patient.png)
+![Add Patient](add_patient.png)
 
-![Schedule Appointment](screenshots/schedule.png)
+![Schedule Appointment](schedule.png)
 
 ## Tech Stack
 - Python 3.11+
