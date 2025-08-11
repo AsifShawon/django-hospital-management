@@ -138,4 +138,4 @@ python manage.py runserver
 ## License
 This project is provided as-is for educational/demo purposes. Refer to the repository for license details if provided.
 
-By [[Asif Bhuiyan Shawon](https://withshawon.vercel.app/)]
+By [Asif Bhuiyan Shawon](https://withshawon.vercel.app/)
